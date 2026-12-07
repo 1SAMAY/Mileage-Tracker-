@@ -1,35 +1,51 @@
-# Mileage Tracker
+# FuelTrack
 
-<a href="https://github.com/1SAMAY/Mileage-Tracker-/releases/latest/download/mileage-tracker.apk"><img src="https://img.shields.io/badge/Download-Android%20APK-168A52?style=for-the-badge&logo=android&logoColor=white" alt="Download the latest Mileage Tracker Android APK"></a>
+Offline fuel, mileage, and vehicle expense tracking for Android.
 
-A simple Android app for tracking fuel economy, trips, costs, and maintenance for your car. It supports petrol and CNG and keeps your driving records together in one place.
+<p align="center">
 
-## What you can track
+**[⬇️ Download the latest Android APK](https://github.com/1SAMAY/Mileage-Tracker-/releases/latest/download/FuelTrack.apk)**
 
-- **Petrol and CNG fill-ups** with odometer readings, quantity, and price. Mileage is shown in km/L for petrol and km/kg for CNG.
-- **Trips and distance** with odometer-based tracking and fuel use recorded against the selected trip.
-- **Fuel costs and trends** with mileage charts and monthly spending summaries.
-- **Services and other expenses** so maintenance costs stay with your vehicle history.
-- **Vehicle dashboard and timeline** for a quick view of your car and recent activity.
-- **Personal display options** including light, dark, and automatic themes, accent colours, and larger text.
+</p>
 
-## Download and install
+FuelTrack records fuel fill-ups and calculates consumption from odometer readings. Data is stored locally on the device, so trip recording works offline.
 
-1. Tap the green **Download Android APK** button above, or [download the latest APK here](https://github.com/1SAMAY/Mileage-Tracker-/releases/latest/download/mileage-tracker.apk).
-2. Open the downloaded mileage-tracker.apk file on your Android phone.
-3. If Android asks, allow your browser or file manager to install apps from this source, then continue the installation.
-4. Open **Mileage Tracker** and add your vehicle and first odometer reading.
+## Features
 
-This app is distributed directly as an APK and is not installed through Google Play. Android may show its standard warning for apps installed from outside the Play Store.
+- Calculates trip distance from start and end odometer readings.
+- Tracks petrol, diesel, CNG, LPG, electric, and configurable fuel units.
+- Calculates mileage, fuel consumed, running cost, and distance per ₹100.
+- Saves trip history and vehicles locally with SQLite.
+- Shows dashboard totals and spending analytics.
+- Exports trips to CSV and supports a JSON data backup.
+- Includes dark and light themes.
 
-## Your data
+## Install on Android
 
-Your vehicle records are stored on your device. There is no account sign-in or cloud sync. Clearing the app's storage or uninstalling it can erase its records, so export or back up your data before changing phones or reinstalling.
+1. Open the download button above on your Android phone.
+2. Download and open `FuelTrack.apk`.
+3. If Android asks, allow your browser or file manager to install unknown apps.
+4. Install FuelTrack.
 
-## Updating the app
+The APK is a test build signed with the Android debug key. It is intended for trying the app, not publishing to the Play Store.
 
-Use the same download button to get the latest release, then install the APK. This is a development-signed build for personal testing. If Android says the update is incompatible with an older installation signed with a different key, uninstalling the older app may be required; that can erase its locally stored data.
+## Build from source
 
-## Feedback
+Install Flutter and Android build tools, then run:
 
-If you find a problem or have a suggestion, open an issue in this repository and include your Android version and the steps to reproduce it. Please do not include personal vehicle records or other private information.
+```sh
+flutter pub get
+flutter test
+flutter build apk --release
+```
+
+Pushing to `main` runs the Android build workflow. When it succeeds, the workflow updates the APK linked above.
+
+## Project layout
+
+- `lib/models`: fuel calculations, vehicles, and trips
+- `lib/data`: SQLite storage and backup
+- `lib/screens`: dashboard, calculator, trip history, vehicles, and analytics
+- `test`: fuel calculation tests
+
+This repository currently builds the Android app. An iOS Xcode project has not been set up here yet.
