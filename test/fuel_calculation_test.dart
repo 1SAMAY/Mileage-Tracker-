@@ -7,7 +7,7 @@ void main() {
     expect(c.quantity, closeTo(22.64772727, 1e-7));
     expect(c.mileage, closeTo(28.70045, 1e-5));
     expect(c.costPerKm, closeTo(3.0661538, 1e-6));
-    expect(c.distancePer100, closeTo(32.6131, 1e-3));
+    expect(c.distancePer100, closeTo(32.61415, 1e-5));
   });
   test('uses electric unit in type and trip estimate', () {
     final c = FuelCalculation.tryCreate(fuelType: FuelType.electric, pricePerUnit: 8, expense: 400, distanceKm: 250)!;
