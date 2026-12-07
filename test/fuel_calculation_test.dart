@@ -5,7 +5,7 @@ void main() {
   test('calculates fuel quantity, mileage, running cost and ₹100 distance', () {
     final c = FuelCalculation.tryCreate(fuelType: FuelType.cng, pricePerUnit: 88, expense: 1993, distanceKm: 650)!;
     expect(c.quantity, closeTo(22.64772727, 1e-7));
-    expect(c.mileage, closeTo(28.6874, 1e-3));
+    expect(c.mileage, closeTo(28.70045, 1e-5));
     expect(c.costPerKm, closeTo(3.0661538, 1e-6));
     expect(c.distancePer100, closeTo(32.6131, 1e-3));
   });
@@ -29,4 +29,3 @@ void main() {
     expect(FuelCalculation.odometerDistance(-1, 100), isNull);
   });
 }
-
