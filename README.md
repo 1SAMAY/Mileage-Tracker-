@@ -4,7 +4,7 @@ Offline fuel, mileage, and vehicle expense tracking for Android.
 
 <p align="center">
 
-**[⬇️ Download the latest Android APK](https://github.com/1SAMAY/Mileage-Tracker-/releases/latest/download/FuelTrack.apk)**
+**[⬇️ Download the latest Android APK](https://github.com/1SAMAY/Mileage-Tracker-/releases/latest/download/app-release.apk)**
 
 </p>
 
@@ -23,7 +23,7 @@ FuelTrack records fuel fill-ups and calculates consumption from odometer reading
 ## Install on Android
 
 1. Open the download button above on your Android phone.
-2. Download and open `FuelTrack.apk`.
+2. Download and open `app-release.apk`.
 3. If Android asks, allow your browser or file manager to install unknown apps.
 4. Install FuelTrack.
 
